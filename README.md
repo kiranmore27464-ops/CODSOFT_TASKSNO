@@ -1,18 +1,16 @@
-# Task 1 - To-Do List Application
+# Task 2 - Simple Calculator
 
-A command-line To-Do List application developed using Python.
+A Python command-line calculator that performs addition, subtraction, multiplication, and division.
 
 ## Features
-- Add new tasks
-- View all tasks
-- Mark tasks as completed
-- Delete tasks
-- Save tasks in `tasks.json` so they remain available after closing the app
+- Accepts two numbers
+- Supports +, -, * and /
+- Handles division by zero
+- Validates invalid numeric input
+- Allows repeated calculations
 
 ## How to Run
-1. Install Python 3.
-2. Open a terminal in this folder.
-3. Run: `python main.py`
+Run `python main.py` using Python 3.
 
 ## Concepts Used
-Python functions, lists, dictionaries, loops, conditional statements, exception handling, and JSON file handling.
+Input/output, variables, type conversion, if-elif-else, loops, functions, and exception handling.
